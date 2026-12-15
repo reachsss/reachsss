@@ -24,7 +24,7 @@ Mention Très Bien ✅
 
 # Intérêts
 J'aime proposer des solutions pour des problèmes concrets, et automatiser des tâches.
-Mon attention se porte vers le DevOps, le SysAdmin, l'informatique embarquée, et bien plus de domaines.  
+Mon attention se porte vers le DevOps, le SysAdmin, les réseaux, l'automatisation, l'informatique embarquée, la Data et bien plus de domaines.  
 
 
 <!--
